@@ -1,0 +1,17 @@
+# env
+.venv/
+__pycache__/
+*.pyc
+
+# outputs / artifacts
+outputs/
+!outputs/.gitkeep
+
+# data
+data/
+*.parquet
+*.csv
+
+# mac/windows
+.DS_Store
+Thumbs.db
