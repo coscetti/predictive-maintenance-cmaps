@@ -1,0 +1,26 @@
+run:
+  name: "fd001_xgb_v0"
+  seed: 42
+  out_dir: "outputs/runs"
+
+dataset_ref:
+  dataset_config: "config/dataset.yaml"
+
+split:
+  val_frac_units: 0.2
+
+features:
+  window: 30
+  min_periods: 10
+
+model:
+  type: "xgb"
+  params:
+    n_estimators: 2000
+    learning_rate: 0.03
+    max_depth: 6
+    subsample: 0.8
+    colsample_bytree: 0.8
+    reg_lambda: 1.0
+    objective: "reg:squarederror"
+  early_stopping_rounds: 50

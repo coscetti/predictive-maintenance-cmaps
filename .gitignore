@@ -11,6 +11,9 @@ outputs/
 data/
 *.parquet
 *.csv
+outputs/data/raw/
+outputs/data/processed/
+outputs/runs/
 
 # mac/windows
 .DS_Store

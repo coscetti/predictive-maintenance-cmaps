@@ -1,0 +1,16 @@
+dataset:
+  raw_dir: "outputs/data/raw/cmaps"
+  processed_dir: "outputs/data/processed"
+  manifests_dir: "outputs/data/manifests"
+
+  # file CMAPSS tipici (train/test + RUL)
+  train_file: "train_FD001.txt"
+  test_file: "test_FD001.txt"
+  rul_file: "RUL_FD001.txt"
+
+  # colonne settings e sensori: CMAPSS standard ha 3 settings e 21 sensori
+  n_settings: 3
+  n_sensors: 21
+
+  # cap opzionale per RUL (molto usato in letteratura)
+  rul_cap: 125
